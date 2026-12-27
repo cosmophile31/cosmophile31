@@ -2,11 +2,7 @@
 <h1 align="center">Hi 👋, I'm Snehankita Bhagat</h1>
 <h3 align="center">Mechanical Engineering @ IIT Roorkee | AI/ML | Data Science | Software Development</h3>
 
-<p align="center">
-  <a href="https://github.com/cosmophile31">
-    <img src="https://komarev.com/ghpvc/?username=cosmophile31&label=Profile%20Views&color=8e7cc3&style=flat" alt="Profile views"/>
-  </a>
-</p>
+
 
 ---
 
